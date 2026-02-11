@@ -1,0 +1,36 @@
+# R
+.Rhistory
+.Rdata
+.RData
+.Rproj.user/
+*.Rproj
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# Local config (keep paths.R and paths.sh templates, ignore local overrides)
+config/paths_local.R
+config/paths_local.sh
+
+# Deprecated scripts (superseded by peak_processing_unified.sh)
+modules/peak_processing.sh
+modules/peak_processing_published.sh
+
+# Internal docs and exploratory plots (not for publication)
+docs/STYLE_GUIDE.md
+docs/PIPELINE_DIAGRAM.md
+plots/explanatory/
+plots/explanatory_plots/
+
+# Miscellaneous
+*.png
+nul

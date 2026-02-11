@@ -1,0 +1,9 @@
+# Configuration Template for ChIRP Pipeline
+# Save as: input/config.xlsx (or convert this TSV to Excel)
+#
+# This file defines species-specific paths and settings for the pipeline.
+# One row per species (human, mouse, etc.)
+#
+species	genomeAssembly	genomeFasta	bowtieBuild	blacklist	genomeCode	refseqFile
+human	hg38	/path/to/hg38.fa	/path/to/bowtie2/hg38	/path/to/hg38_blacklist.bed	hs	/path/to/hg38_refseq.txt
+mouse	mm10	/path/to/mm10.fa	/path/to/bowtie2/mm10	/path/to/mm10_blacklist.bed	mm	/path/to/mm10_refseq.txt

@@ -1,0 +1,19 @@
+# Published Peaks Input Template for ChIRP Pipeline
+# Save as: input/published_peaks_input.xlsx
+#
+# This file is used when analyzing externally published peak files
+# (e.g., peaks from published papers rather than calling peaks yourself).
+#
+# Column descriptions:
+#   sample         - Sample identifier (your naming convention)
+#   gsm            - Associated GSM accession(s) from the original study
+#   gse            - GEO Series accession
+#   species        - Species: human or mouse
+#   genomeAssembly - Genome assembly: hg19, hg38, mm10, mm39
+#   probeTarget    - Target RNA/gene name
+#   targetTx       - Target transcript ID
+#   peakFile       - Path to the published peak file (BED format)
+#
+sample	gsm	gse	species	genomeAssembly	probeTarget	targetTx	peakFile
+HOTAIR_published	GSM776398	GSE31332	human	hg19	HOTAIR	HOTAIR_NR_003716	/path/to/published/HOTAIR_peaks.bed
+Xist_published	GSM1234567	GSE56789	mouse	mm10	Xist	Xist_NR_001463	/path/to/published/Xist_peaks.bed

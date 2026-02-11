@@ -1,0 +1,23 @@
+# Probe Sequences Template for ChIRP Pipeline
+# Save as: auxiliary/probes.xlsx
+#
+# This file contains probe sequences for each study/target combination.
+# Probes are used to generate FASTA files and dinucleotide-shuffled controls.
+#
+# Column descriptions:
+#   gse          - GEO Series accession
+#   probeTarget  - Target RNA/gene name
+#   probeSeq     - Probe DNA sequence (5' to 3')
+#   probeTypes   - Probe set: even, odd, or single
+#   probeNameRep - Probe number within the set (1, 2, 3, ...)
+#   level        - Probe level: even, odd, or single
+#   species      - Species: human or mouse
+#   targetTx     - Target transcript (optional, for reference)
+#
+gse	probeTarget	probeSeq	probeTypes	probeNameRep	level	species	targetTx
+GSE31332	HOTAIR	AAACGCCTTCTTCCCCTTCC	even	1	even	human	HOTAIR_NR_003716
+GSE31332	HOTAIR	TGCCAAGGGCAGTAGTCACT	even	2	even	human	HOTAIR_NR_003716
+GSE31332	HOTAIR	AAGCTGCTTCTAGCTCTTCC	odd	1	odd	human	HOTAIR_NR_003716
+GSE31332	HOTAIR	GCATGCAGCGAGTCTCAAGT	odd	2	odd	human	HOTAIR_NR_003716
+GSE31332	LacZ	ATAATTTCACCGCCGAAAGG	even	1	even	human	NA
+GSE31332	LacZ	ATTACGCCAGCTGGCGAAAG	odd	1	odd	human	NA

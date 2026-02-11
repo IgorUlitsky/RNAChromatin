@@ -1,0 +1,27 @@
+# Sample Metadata Template for ChIRP Pipeline
+# Save as: input/gsm_tbl_full.xlsx (or input/chirp_runs_curated.tsv)
+#
+# This file contains sample metadata from GEO. One row per GSM sample.
+# After downloading SRA metadata with data_preparation.R, manually curate it to match this format.
+#
+# Column descriptions:
+#   gse         - GEO Series accession (e.g., GSE31332)
+#   gsm         - GEO Sample accession (e.g., GSM776398)
+#   gsmInput    - Input control GSM(s), space-separated if multiple (or NA if none)
+#   run         - SRA run accession(s), space-separated if multiple (e.g., SRR392324 SRR392325)
+#   readLevel   - Sequencing type: single or paired
+#   sampleType  - Sample type: input or treatment
+#   probeTarget - Target RNA/gene name (e.g., HOTAIR, Xist, MALAT1)
+#   probeType   - Probe set: even, odd, or single
+#   targetTx    - Target transcript ID for coordinate extraction
+#   cellLine    - Cell line used (e.g., HeLa, mESC, MDA-MB-231)
+#   treatment1  - Primary treatment condition (or NA)
+#   treatment2  - Secondary treatment condition (or NA)
+#   genotype    - Genotype/strain (e.g., WT, KO, or NA)
+#   species     - Species: human or mouse
+#   method      - Method: ChIRP or RAP
+#
+gse	gsm	gsmInput	run	readLevel	sampleType	probeTarget	probeType	targetTx	cellLine	treatment1	treatment2	genotype	species	method
+GSE31332	GSM776398	GSM776400	SRR392324	single	treatment	HOTAIR	even	HOTAIR_NR_003716	MDA-MB-231	NA	NA	WT	human	ChIRP
+GSE31332	GSM776399	GSM776400	SRR392325	single	treatment	HOTAIR	odd	HOTAIR_NR_003716	MDA-MB-231	NA	NA	WT	human	ChIRP
+GSE31332	GSM776400	NA	SRR392326	single	input	HOTAIR	single	HOTAIR_NR_003716	MDA-MB-231	NA	NA	WT	human	ChIRP
